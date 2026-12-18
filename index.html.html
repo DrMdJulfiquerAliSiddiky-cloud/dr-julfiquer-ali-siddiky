@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Md. Julfiquer Ali Siddiky | Urology Specialist &amp; Surgeon</title>
+    <meta name="description" content="Dr. Md. Julfiquer Ali Siddiky - MBBS, FCPS (Surgery), MS (Urology). Urology (Kidneys, Bladder, Ureters, Prostate) Specialist &amp; Surgeon at Rangpur Medical College &amp; Hospital. Chamber: Labaid Diagnostic Rangpur – Unit 02.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-dark: #0a2d6e;
+            --primary: #0d5bb5;
+            --primary-light: #1e88e5;
+            --accent-bg: #eef5ff;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --border-color: #e2e8f0;
+            --white: #ffffff;
+            --whatsapp: #25D366;
+            --facebook: #1877F2;
+            --shadow-sm: 0 2px 8px rgba(10, 45, 110, 0.06);
+            --shadow-md: 0 8px 24px rgba(10, 45, 110, 0.1);
+            --radius: 14px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans Bengali', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.65;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Top Bar & Header */
+        .top-bar {
+            background: var(--primary-dark);
+            color: var(--white);
+            font-size: 0.875rem;
+            padding: 8px 0;
+        }
+
+        .top-bar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-bar-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            align-items: center;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-avatar {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+            border: 2px solid var(--primary);
+        }
+
+        .brand-text h1 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            line-height: 1.2;
+        }
+
+        .brand-text span {
+            font-size: 0.8rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            transition: color 0.25s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-cta {
+            background: var(--primary);
+            color: var(--white) !important;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-weight: 600 !important;
+            transition: background 0.25s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--primary-dark) !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 6px;
+        }
+
+        .menu-toggle svg {
+            width: 28px;
+            height: 28px;
+            color: var(--primary-dark);
+        }
+
+        /* Banner Strip */
+        .banner-section {
+            background: linear-gradient(180deg, #e6f2ff 0%, var(--bg-light) 100%);
+            padding: 24px 0 0;
+        }
+
+        .banner-wrapper {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            background: var(--white);
+        }
+
+        .banner-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Hero / Doctor Profile Section */
+        .hero {
+            padding: 45px 0 60px;
+        }
+
+        .profile-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            padding: 36px;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 36px;
+            align-items: center;
+            border: 1px solid var(--border-color);
+        }
+
+        .profile-photo-box {
+            text-align: center;
+        }
+
+        .profile-photo-box img {
+            width: 100%;
+            max-width: 260px;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+            object-position: top;
+            border-radius: 12px;
+            border: 4px solid var(--accent-bg);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .badge-exp {
+            display: inline-block;
+            margin-top: 14px;
+            background: var(--accent-bg);
+            color: var(--primary-dark);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 6px 16px;
+            border-radius: 50px;
+            border: 1px solid #bfdbfe;
+        }
+
+        .profile-details h2 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .qualifications {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .specialty-pill {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--primary-dark), var(--primary));
+            color: var(--white);
+            padding: 7px 18px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .profile-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-bottom: 22px;
+            padding: 16px;
+            background: var(--bg-light);
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+        }
+
+        .meta-item {
+            font-size: 0.92rem;
+        }
+
+        .meta-item strong {
+            display: block;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .meta-item span {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 22px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-whatsapp {
+            background: var(--whatsapp);
+            color: var(--white);
+        }
+
+        .btn-outline {
+            background: var(--white);
+            color: var(--primary-dark);
+            border: 1.5px solid var(--primary);
+        }
+
+        /* Section Common */
+        section {
+            padding: 64px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 42px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: var(--accent-bg);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 5px 14px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 10px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.02rem;
+        }
+
+        /* About Section */
+        .about-section {
+            background: var(--white);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .about-box {
+            background: var(--accent-bg);
+            border-left: 5px solid var(--primary);
+            padding: 28px 32px;
+            border-radius: 10px;
+            font-size: 1.05rem;
+            color: var(--text-dark);
+        }
+
+        .about-box p + p {
+            margin-top: 12px;
+        }
+
+        /* Clinical Services / Specialties */
+        .category-block {
+            margin-bottom: 48px;
+        }
+
+        .category-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .category-title-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: linear-gradient(90deg, var(--primary-dark), var(--primary));
+            color: var(--white);
+            padding: 16px 24px;
+            border-radius: 10px;
+            margin-bottom: 22px;
+        }
+
+        .category-title-bar h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .category-title-bar span {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.16);
+            padding: 4px 14px;
+            border-radius: 50px;
+        }
+
+        .conditions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .condition-card {
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+        }
+
+        .condition-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: #93c5fd;
+        }
+
+        .condition-card h4 {
+            font-size: 1.12rem;
+            color: var(--primary-dark);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .condition-bn {
+            display: inline-block;
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .condition-card p {
+            font-size: 0.94rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* Related Health Topics (Dynamic CMS Section) */
+        .topics-section {
+            background: var(--white);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .topic-categories {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .topic-filter-btn {
+            background: var(--bg-light);
+            border: 1px solid var(--border-color);
+            color: var(--text-dark);
+            padding: 7px 16px;
+            border-radius: 50px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .topic-filter-btn:hover,
+        .topic-filter-btn.active {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .article-card {
+            background: var(--bg-light);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .article-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .article-badge {
+            display: inline-block;
+            background: var(--accent-bg);
+            color: var(--primary);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+            width: fit-content;
+        }
+
+        .article-title {
+            font-size: 1.15rem;
+            color: var(--primary-dark);
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .article-meta {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .read-more-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.92rem;
+        }
+
+        .read-more-link:hover {
+            color: var(--primary-dark);
+        }
+
+        .articles-empty-state {
+            text-align: center;
+            padding: 42px 24px;
+            background: var(--bg-light);
+            border: 1px dashed #cbd5e1;
+            border-radius: var(--radius);
+            color: var(--text-muted);
+        }
+
+        .articles-empty-state h4 {
+            color: var(--primary-dark);
+            margin-bottom: 6px;
+            font-size: 1.1rem;
+        }
+
+        /* Contact & Appointment Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .contact-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 32px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-card h3 {
+            font-size: 1.35rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--accent-bg);
+        }
+
+        .info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .info-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-bg);
+            color: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-content strong {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        .info-content span,
+        .info-content a {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .info-content a:hover {
+            color: var(--primary);
+        }
+
+        .closed-badge {
+            display: inline-block;
+            background: #fee2e2;
+            color: #b91c1c;
+            padding: 2px 10px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .social-contact-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 8px;
+        }
+
+        .social-btn {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 20px;
+            border-radius: 10px;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1rem;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .social-btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.95;
+        }
+
+        .social-btn svg {
+            width: 24px;
+            height: 24px;
+            flex-shrink: 0;
+        }
+
+        .social-btn.facebook { background: var(--facebook); }
+        .social-btn.whatsapp { background: var(--whatsapp); }
+        .social-btn.phone { background: var(--primary-dark); }
+
+        .map-btn {
+            margin-top: 20px;
+            display: inline-flex;
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: #cbd5e1;
+            padding: 56px 0 24px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+            margin-bottom: 36px;
+        }
+
+        .footer-col h4 {
+            color: var(--white);
+            font-size: 1.15rem;
+            margin-bottom: 16px;
+        }
+
+        .footer-col p {
+            font-size: 0.92rem;
+            margin-bottom: 8px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #e2e8f0;
+            font-size: 0.94rem;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.88rem;
+            color: #94a3b8;
+        }
+
+        /* Floating WhatsApp Button */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 60px;
+            height: 60px;
+            background: var(--whatsapp);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+            z-index: 1200;
+            transition: transform 0.25s;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.08);
+        }
+
+        .floating-whatsapp svg {
+            width: 32px;
+            height: 32px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 900px) {
+            .profile-card {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding: 26px 20px;
+            }
+
+            .profile-meta {
+                text-align: left;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 20px;
+                gap: 16px;
+                box-shadow: var(--shadow-md);
+                border-top: 1px solid var(--border-color);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .profile-details h2 {
+                font-size: 1.55rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.6rem;
+            }
+
+            .conditions-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-info">
+                <span>BM&amp;DC Registration No: A 39766</span>
+                <span>Visiting Hours: 3:00 PM – 9:00 PM (Closed: Tuesday &amp; Friday)</span>
+            </div>
+            <div>
+                <a href="tel:+8801356348304" style="font-weight: 600;">Appointment: +8801356348304</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="#home" class="brand">
+                <img src="doctor-photo.jpg" alt="Dr. Md. Julfiquer Ali Siddiky" class="brand-avatar" onerror="this.style.display='none'">
+                <div class="brand-text">
+                    <h1>Dr. Md. Julfiquer Ali Siddiky</h1>
+                    <span>Assistant Professor (Urology)</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Profile</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Specialties</a></li>
+                <li><a href="#health-topics">Health Topics</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="tel:+8801356348304" class="nav-cta">Call Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Official Banner Section -->
+    <div class="banner-section" id="home">
+        <div class="container">
+            <div class="banner-wrapper">
+                <img src="doctor-banner.jpg" alt="Dr. Md. Julfiquer Ali Siddiky - Assistant Professor (Urology), Urologist & Surgeon">
+            </div>
+        </div>
+    </div>
+
+    <!-- Doctor Profile Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="profile-card">
+                <div class="profile-photo-box">
+                    <img src="doctor-photo.jpg" alt="Dr. Md. Julfiquer Ali Siddiky">
+                    <div class="badge-exp">15 Years Experience</div>
+                </div>
+
+                <div class="profile-details">
+                    <h2>Dr. Md. Julfiquer Ali Siddiky</h2>
+                    <p class="qualifications">MBBS, FCPS (Surgery), MS (Urology)</p>
+                    <div class="specialty-pill">Urology (Kidneys, Bladder, Ureters, Prostate) Specialist &amp; Surgeon</div>
+
+                    <div class="profile-meta">
+                        <div class="meta-item">
+                            <strong>Designation</strong>
+                            <span>Assistant Professor (Urology)</span>
+                        </div>
+                        <div class="meta-item">
+                            <strong>Institution</strong>
+                            <span>Rangpur Medical College &amp; Hospital</span>
+                        </div>
+                        <div class="meta-item">
+                            <strong>BM&amp;DC Registration No</strong>
+                            <span>A 39766</span>
+                        </div>
+                        <div class="meta-item">
+                            <strong>Patient Reviews</strong>
+                            <span>Be the first to review</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="tel:+8801356348304" class="btn btn-primary">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+                            Book Appointment (+8801356348304)
+                        </a>
+                        <a href="https://wa.me/8801356348304" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.156-.203-1.234-1.641-1.234-3.125 0-1.484.781-2.219 1.063-2.516.281-.297.609-.375.813-.375s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.719-.172 1.422z"/></svg>
+                            WhatsApp
+                        </a>
+                        <a href="#contact" class="btn btn-outline">Chamber &amp; Timings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Doctor -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About the Doctor</span>
+                <h2>Dr. Md. Julfiquer Ali Siddiky</h2>
+            </div>
+
+            <div class="about-box">
+                <p>Dr. Md. Julfiquer Ali Siddiky is an experienced Urology (Kidneys, Bladder, Ureters, Prostate) Specialist &amp; Surgeon with 15 years of clinical and academic experience. He holds an MBBS degree alongside prestigious postgraduate qualifications including FCPS (Surgery) and MS (Urology).</p>
+                <p>He currently serves as an Assistant Professor (Urology) at Rangpur Medical College &amp; Hospital.</p>
+                <p>His clinical expertise and specialized medical services include the following conditions:</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinical Expertise & Specialized Medical Services -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Clinical Expertise</span>
+                <h2>Specialized Medical Services &amp; Conditions Treated</h2>
+                <p>Comprehensive diagnosis, medical management, and surgical care for urological and male reproductive conditions.</p>
+            </div>
+
+            <!-- 1. Kidney & Ureter Disorders -->
+            <div class="category-block">
+                <div class="category-title-bar">
+                    <h3>1. Kidney &amp; Ureter Disorders</h3>
+                    <span>কিডনি ও ইউরেটারের রোগসমূহ</span>
+                </div>
+
+                <div class="conditions-grid">
+                    <article class="condition-card">
+                        <h4>Kidney Stones &amp; Ureteric Calculi</h4>
+                        <span class="condition-bn">কিডনি ও ইউরেটারের পাথর</span>
+                        <p>Mineral deposits forming in the kidneys or lodging in the ureters, causing severe flank/back pain, nausea, and blood in the urine. Treatment options include ESWL, URS, RIRS, and PCNL.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Hydronephrosis &amp; Pelvi-Ureteric Junction (PUJ) Obstruction</h4>
+                        <span class="condition-bn">হাইড্রোনেফ্রোসিস বা কিডনি ফুলে যাওয়া</span>
+                        <p>Swelling of the kidney due to urine buildup caused by blockage at the kidney-ureter junction, stones, or strictures.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Pyelonephritis &amp; Renal Abscess</h4>
+                        <span class="condition-bn">কিডনির সংক্রমণ ও ফোড়া</span>
+                        <p>Bacterial infections of the kidney causing high fever, chills, flank pain, and painful urination.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Renal Cell Carcinoma &amp; Upper Tract Urothelial Carcinoma</h4>
+                        <span class="condition-bn">কিডনি ও ইউরেটারের ক্যান্সার</span>
+                        <p>Malignant tumors of the kidney or ureter lining.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Renal Cysts, Polycystic Kidney Disease &amp; Congenital Anomalies</h4>
+                        <span class="condition-bn">কিডনির সিস্ট ও জন্মগত ত্রুটি</span>
+                        <p>Simple or complex kidney cysts, horseshoe kidney, ectopic kidney, and vesicoureteral reflux (VUR).</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- 2. Prostate Gland Disorders -->
+            <div class="category-block">
+                <div class="category-title-bar">
+                    <h3>2. Prostate Gland Disorders</h3>
+                    <span>প্রোস্টেট গ্রন্থির রোগসমূহ</span>
+                </div>
+
+                <div class="conditions-grid">
+                    <article class="condition-card">
+                        <h4>Benign Prostatic Hyperplasia (BPH)</h4>
+                        <span class="condition-bn">প্রোস্টেট গ্রন্থি বড় হওয়া</span>
+                        <p>Non-cancerous enlargement of the prostate causing weak urine stream, frequent urination, nocturia, urgency, and incomplete bladder emptying.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Prostate Cancer &amp; Elevated PSA</h4>
+                        <span class="condition-bn">প্রোস্টেট ক্যান্সার</span>
+                        <p>Malignant growth in the prostate gland detected through PSA screening, DRE, MRI, and prostate biopsy.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Acute &amp; Chronic Prostatitis</h4>
+                        <span class="condition-bn">প্রোস্টেটের প্রদাহ বা ইনফেকশন</span>
+                        <p>Inflammation or bacterial infection of the prostate causing pelvic pain, painful urination, fever, and painful ejaculation.</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- 3. Urinary Bladder & Urethra Disorders -->
+            <div class="category-block">
+                <div class="category-title-bar">
+                    <h3>3. Urinary Bladder &amp; Urethra Disorders</h3>
+                    <span>মূত্রথলি ও মূত্রনালীর রোগসমূহ</span>
+                </div>
+
+                <div class="conditions-grid">
+                    <article class="condition-card">
+                        <h4>Urinary Tract Infections (UTIs) &amp; Cystitis</h4>
+                        <span class="condition-bn">মূত্রনালীর সংক্রমণ বা ইউটিআই</span>
+                        <p>Bacterial infections causing burning urination, urgency, frequency, and cloudy or foul-smelling urine.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Urinary Bladder Cancer &amp; Hematuria</h4>
+                        <span class="condition-bn">মূত্রথলির ক্যান্সার ও প্রস্রাবের সাথে রক্ত যাওয়া</span>
+                        <p>Bladder tumors presenting with blood in the urine.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Overactive Bladder (OAB), Urinary Incontinence &amp; Neurogenic Bladder</h4>
+                        <span class="condition-bn">মূত্রথলির নিয়ন্ত্রণহীনতা ও নিউরোজেনিক ব্লাডার</span>
+                        <p>Sudden uncontrollable urge to urinate, involuntary urine leakage, and nerve-related bladder dysfunction.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Acute &amp; Chronic Urinary Retention</h4>
+                        <span class="condition-bn">প্রস্রাব আটকে যাওয়া</span>
+                        <p>Inability to empty the bladder completely or suddenly being unable to pass urine.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Interstitial Cystitis / Painful Bladder Syndrome &amp; Bladder Stones</h4>
+                        <span class="condition-bn">ইন্টারস্টিশিয়াল সিস্টাইটিস ও মূত্রথলির পাথর</span>
+                        <p>Chronic pelvic/bladder pain and pressure without infection, as well as stones forming inside the urinary bladder.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Urethral Stricture, Meatal Stenosis &amp; Hypospadias</h4>
+                        <span class="condition-bn">মূত্রনালী সরু হয়ে যাওয়া ও জন্মগত ত্রুটি</span>
+                        <p>Scar-induced narrowing of the urethra causing a thin, split, or obstructed urine stream.</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- 4. Male Reproductive & Scrotal Conditions -->
+            <div class="category-block">
+                <div class="category-title-bar">
+                    <h3>4. Male Reproductive &amp; Scrotal Conditions</h3>
+                    <span>পুরুষদের প্রজনন ও অণ্ডকোষের রোগসমূহ</span>
+                </div>
+
+                <div class="conditions-grid">
+                    <article class="condition-card">
+                        <h4>Varicocele &amp; Hydrocele</h4>
+                        <span class="condition-bn">ভেরিকোসিল ও হাইড্রোসিল</span>
+                        <p>Enlarged veins within the scrotum or fluid accumulation around the testicle.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Testicular Torsion, Epididymitis &amp; Orchitis</h4>
+                        <span class="condition-bn">অণ্ডকোষ প্যাঁচ খেয়ে যাওয়া ও প্রদাহ</span>
+                        <p>Testicular torsion is an acute surgical emergency. Epididymitis and orchitis are infections or inflammation of the reproductive organs.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Male Infertility, Erectile Dysfunction &amp; Peyronie's Disease</h4>
+                        <span class="condition-bn">পুরুষ বন্ধ্যাত্ব ও যৌন স্বাস্থ্য সমস্যা</span>
+                        <p>Low sperm count, obstructive azoospermia, erectile dysfunction, premature ejaculation, and penile curvature.</p>
+                    </article>
+
+                    <article class="condition-card">
+                        <h4>Testicular Cancer, Penile Cancer &amp; Undescended Testis</h4>
+                        <span class="condition-bn">অণ্ডকোষ ও পুরুষাঙ্গের ক্যান্সার এবং জন্মগত ত্রুটি</span>
+                        <p>Scrotal or penile malignancies and cryptorchidism (undescended testicles).</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Health Topics (Dynamic Database/CMS Powered) -->
+    <section id="health-topics" class="topics-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Patient Education</span>
+                <h2>Related Health Topics</h2>
+                <p>Learn More About Your Condition</p>
+            </div>
+
+            <!-- Relevant Urology Specialty Categories -->
+            <div class="topic-categories" id="topicCategories">
+                <button class="topic-filter-btn active" data-category="All">All</button>
+                <button class="topic-filter-btn" data-category="Urology">Urology</button>
+                <button class="topic-filter-btn" data-category="Kidney">Kidney</button>
+                <button class="topic-filter-btn" data-category="Kidney Stones">Kidney Stones</button>
+                <button class="topic-filter-btn" data-category="Bladder">Bladder</button>
+                <button class="topic-filter-btn" data-category="Prostate">Prostate</button>
+                <button class="topic-filter-btn" data-category="Urinary Tract Infection">Urinary Tract Infection</button>
+                <button class="topic-filter-btn" data-category="Male Reproductive Health">Male Reproductive Health</button>
+            </div>
+
+            <!-- Dynamic Articles Container (No hardcoded sample articles) -->
+            <div id="articlesContainer"></div>
+        </div>
+    </section>
+
+    <!-- Contact & Appointment Information -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Appointment &amp; Chamber</span>
+                <h2>Contact &amp; Appointment Information</h2>
+                <p>Book your serial or reach out via Phone, WhatsApp, or Facebook.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Chamber Details Card -->
+                <div class="contact-card">
+                    <h3>Chamber Details</h3>
+                    <ul class="info-list">
+                        <li>
+                            <div class="info-icon">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                            </div>
+                            <div class="info-content">
+                                <strong>Chamber Name</strong>
+                                <span>Labaid Diagnostic Rangpur – Unit 02</span>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="info-icon">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div class="info-content">
+                                <strong>Address</strong>
+                                <span>House #69, Dhap, Jail Road, Rangpur, Bangladesh.</span>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="info-icon">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div class="info-content">
+                                <strong>Appointment &amp; Serial Booking</strong>
+                                <a href="tel:+8801356348304">+8801356348304</a>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="info-icon">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div class="info-content">
+                                <strong>Visiting Hours</strong>
+                                <span>3:00 PM – 9:00 PM</span>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="info-icon">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div class="info-content">
+                                <strong>Weekly Closed</strong>
+                                <span class="closed-badge">Tuesday &amp; Friday</span>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- Note: Hospital Rating Information (5.00 / 4.90 ratings) omitted pending verification -->
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=25.762050%2C89.235345" target="_blank" rel="noopener noreferrer" class="btn btn-primary map-btn">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+                        Get Google Maps Directions
+                    </a>
+                </div>
+
+                <!-- Direct Contact & Social Media Links -->
+                <div class="contact-card">
+                    <h3>Direct Contact &amp; Social Media</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 20px;">Connect directly for appointment booking, chamber inquiries, and updates:</p>
+
+                    <div class="social-contact-buttons">
+                        <a href="tel:+8801356348304" class="social-btn phone">
+                            <!-- Official Phone Icon -->
+                            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+                            <span>Call Now: +8801356348304</span>
+                        </a>
+
+                        <a href="https://wa.me/8801356348304" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp">
+                            <!-- Official WhatsApp Icon -->
+                            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.156-.203-1.234-1.641-1.234-3.125 0-1.484.781-2.219 1.063-2.516.281-.297.609-.375.813-.375s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.719-.172 1.422z"/></svg>
+                            <span>Message on WhatsApp</span>
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1JeE7drj6k/" target="_blank" rel="noopener noreferrer" class="social-btn facebook">
+                            <!-- Official Facebook Icon -->
+                            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                            <span>Visit Official Facebook Page</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Dr. Md. Julfiquer Ali Siddiky</h4>
+                    <p>MBBS, FCPS (Surgery), MS (Urology)</p>
+                    <p>Urology (Kidneys, Bladder, Ureters, Prostate) Specialist &amp; Surgeon</p>
+                    <p>Assistant Professor (Urology), Rangpur Medical College &amp; Hospital</p>
+                    <p>BM&amp;DC Registration No: A 39766</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Chamber Information</h4>
+                    <p><strong>Labaid Diagnostic Rangpur – Unit 02</strong></p>
+                    <p>House #69, Dhap, Jail Road, Rangpur, Bangladesh.</p>
+                    <p>Visiting Hours: 3:00 PM – 9:00 PM</p>
+                    <p>Weekly Closed: Tuesday &amp; Friday</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect &amp; Appointment</h4>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="tel:+8801356348304">
+                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+                                Call Now (+8801356348304)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/8801356348304" target="_blank" rel="noopener noreferrer">
+                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.156-.203-1.234-1.641-1.234-3.125 0-1.484.781-2.219 1.063-2.516.281-.297.609-.375.813-.375s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.719-.172 1.422z"/></svg>
+                                WhatsApp
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.facebook.com/share/1JeE7drj6k/" target="_blank" rel="noopener noreferrer">
+                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                                Facebook
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Dr. Md. Julfiquer Ali Siddiky. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/8801356348304" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.156-.203-1.234-1.641-1.234-3.125 0-1.484.781-2.219 1.063-2.516.281-.297.609-.375.813-.375s.406 0 .578.016c.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.719-.172 1.422z"/></svg>
+    </a>
+
+    <script>
+        // Set Current Year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Dynamic Health Topics Loader (CMS / Database Integration)
+        // Replace ARTICLES_API_ENDPOINT with your actual backend/CMS API URL
+        const ARTICLES_API_ENDPOINT = '/api/articles';
+        const ALLOWED_CATEGORIES = [
+            'Urology',
+            'Kidney',
+            'Kidney Stones',
+            'Bladder',
+            'Prostate',
+            'Urinary Tract Infection',
+            'Male Reproductive Health'
+        ];
+
+        let allArticles = [];
+
+        function escapeHTML(str) {
+            const div = document.createElement('div');
+            div.textContent = str || '';
+            return div.innerHTML;
+        }
+
+        function renderArticles(categoryFilter = 'All') {
+            const container = document.getElementById('articlesContainer');
+
+            const filtered = categoryFilter === 'All'
+                ? allArticles
+                : allArticles.filter(article => article.category === categoryFilter);
+
+            if (!filtered || filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="articles-empty-state">
+                        <h4>No health articles published yet</h4>
+                        <p>Published Urology articles from the database or CMS will appear here automatically.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const grid = document.createElement('div');
+            grid.className = 'articles-grid';
+
+            // Append all published articles without overwriting older ones
+            filtered.forEach(article => {
+                const detailsUrl = article.url || `article.html?id=${encodeURIComponent(article.id || article.slug)}`;
+                const card = document.createElement('article');
+                card.className = 'article-card';
+                card.innerHTML = `
+                    <div>
+                        <span class="article-badge">${escapeHTML(article.category)}</span>
+                        <h3 class="article-title">${escapeHTML(article.title)}</h3>
+                        <div class="article-meta">
+                            <span>By ${escapeHTML(article.author || 'Dr. Md. Julfiquer Ali Siddiky')}</span>
+                            <span>${escapeHTML(article.publishedDate)}</span>
+                        </div>
+                    </div>
+                    <a href="${escapeHTML(detailsUrl)}" class="read-more-link">
+                        Read More
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                `;
+                grid.appendChild(card);
+            });
+
+            container.innerHTML = '';
+            container.appendChild(grid);
+        }
+
+        async function loadArticlesFromCMS() {
+            try {
+                const response = await fetch(ARTICLES_API_ENDPOINT);
+                if (!response.ok) throw new Error('CMS endpoint not connected');
+                const data = await response.json();
+
+                // Filter to relevant Urology categories & preserve all published articles
+                const articles = Array.isArray(data) ? data : (data.articles || []);
+                allArticles = articles.filter(item => ALLOWED_CATEGORIES.includes(item.category));
+            } catch (error) {
+                allArticles = [];
+            }
+            renderArticles('All');
+        }
+
+        // Category Filter Buttons
+        document.querySelectorAll('.topic-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.topic-filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderArticles(btn.dataset.category);
+            });
+        });
+
+        loadArticlesFromCMS();
+    </script>
+</body>
+</html>
